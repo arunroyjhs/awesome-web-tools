@@ -65,6 +65,7 @@
 - Sublime Text 3 `Text Editor` - https://www.sublimetext.com/3
 - Docker - https://www.docker.com/
 - Vagrant `Development environments made easy.` - https://www.vagrantup.com/
+- [PDF Mavericks](https://www.pdfmavericks.com) `Browser-based PDF + JSON toolkit. 25+ tools, no upload, free.` - https://www.pdfmavericks.com
 
 ### :anchor: Deployment Tools `Tools which help making deployment easy #mostly-automated`
 - Deploybot `Easy Deploy` - https://deploybot.com/
